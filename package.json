@@ -1,0 +1,38 @@
+{
+  "name": "@tuanha-98/rpc-inspector",
+  "version": "0.1.0",
+  "description": "Check EVM RPC behavior from your terminal or TypeScript.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "rpc-inspector": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "tsc && chmod +x dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tuanha-98/rpc-inspector.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
