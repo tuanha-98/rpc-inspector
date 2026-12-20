@@ -3,7 +3,9 @@
 Check whether an EVM endpoint actually applies state and block overrides.
 Includes a CLI and a typed ESM library. No runtime dependencies, wallet, or private key.
 
-[Watch the 20-second CLI and SDK demo on Anvil](https://github.com/tuanha-98/rpc-inspector/blob/main/docs/demo.mp4)
+![RPC Inspector CLI and SDK running five checks on Anvil](https://raw.githubusercontent.com/tuanha-98/rpc-inspector/main/docs/demo.gif)
+
+[Watch the MP4 demo](https://github.com/tuanha-98/rpc-inspector/blob/main/docs/demo.mp4)
 
 ### Quick start
 
